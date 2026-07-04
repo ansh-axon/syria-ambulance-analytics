@@ -26,7 +26,7 @@ An **End-To-End Data Analytics Project** Where I Analyzed 1,82,578 Emergency Amb
 ---
 
 ##  Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ---
 
