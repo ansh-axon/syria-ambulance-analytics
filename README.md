@@ -39,14 +39,15 @@ An **End-To-End Data Analytics Project** Where I Analyzed 1,82,578 Emergency Amb
 
 ---
 
-##  Project Structure
-​```
+## Project Structure
+
+```
 ├── cleaning_pipeline.ipynb   # Python cleaning notebook
 ├── queries.sql               # Star schema + KPI queries
 ├── dashboard.pbix            # Power BI file
 ├── dashboard.png             # Dashboard screenshot
 └── insights.pdf              # Presentation
-​```
+```
 
 ---
 
